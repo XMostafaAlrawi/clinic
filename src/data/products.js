@@ -1,0 +1,72 @@
+export const products = [
+  {
+    id: 1,
+    name: 'إزالة شعر للجسم كامل (فول بدي)',
+    category: 'إزالة شعر بالليزر',
+    price: 150000,
+    originalPrice: 180000,
+    discountPercentage: 17,
+    image: 'https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=400&h=400&fit=crop',
+    description: 'جلسة إزالة شعر لكامل الجسم باستخدام أحدث تقنيات أجهزة الليزر البارد والآمن للبشرة.',
+    doctorName: 'د. ريم أحمد',
+    days: 'السبت، الأحد، الثلاثاء',
+    timeFrom: '09:00 AM',
+    timeTo: '05:00 PM'
+  },
+  {
+    id: 2,
+    name: 'إزالة شعر منطقة اليدين والأرجل',
+    category: 'إزالة شعر بالليزر',
+    price: 75000,
+    originalPrice: 90000,
+    discountPercentage: 16,
+    image: 'https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=400&h=400&fit=crop',
+    description: 'جلسة إزالة شعر مخصصة لمنطقتي اليدين والأرجل بالكامل مع جلسة رتوش مجانية.',
+    doctorName: 'د. ريم أحمد',
+    days: 'السبت، الأحد، الثلاثاء',
+    timeFrom: '09:00 AM',
+    timeTo: '05:00 PM'
+  },
+  {
+    id: 3,
+    name: 'تبييض الأسنان بالليزر وقوالب التبييض',
+    category: 'تجميل الأسنان',
+    price: 200000,
+    originalPrice: 250000,
+    discountPercentage: 20,
+    image: 'https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=400&h=400&fit=crop',
+    description: 'تبييض الأسنان الفوري بجلسة واحدة باستخدام تقنية الليزر وتوفير قوالب تبييض منزلية.',
+    doctorName: 'د. علي حسين',
+    days: 'الإثنين، الأربعاء، الخميس',
+    timeFrom: '10:00 AM',
+    timeTo: '06:00 PM'
+  },
+  {
+    id: 4,
+    name: 'تنظيف الأسنان وإزالة الجير والتصبغات',
+    category: 'تجميل الأسنان',
+    price: 50000,
+    originalPrice: 50000,
+    discountPercentage: 0,
+    image: 'https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=400&h=400&fit=crop',
+    description: 'إزالة الرواسب الكلسية والتصبغات وتلميع الأسنان بجلسة واحدة آمنة وسريعة.',
+    doctorName: 'د. علي حسين',
+    days: 'الإثنين، الأربعاء، الخميس',
+    timeFrom: '10:00 AM',
+    timeTo: '06:00 PM'
+  },
+  {
+    id: 5,
+    name: 'تنظيف البشرة العميق (هيدرافيشيال)',
+    category: 'العناية بالبشرة',
+    price: 80000,
+    originalPrice: 100000,
+    discountPercentage: 20,
+    image: 'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=400&h=400&fit=crop',
+    description: 'جلسة تنظيف عميق للبشرة لتقشير الخلايا الميتة وترطيب عميق وتغذية بالفيتامينات.',
+    doctorName: 'د. سارة خالد',
+    days: 'الأحد، الثلاثاء، الأربعاء',
+    timeFrom: '01:00 PM',
+    timeTo: '08:00 PM'
+  }
+];

@@ -1,0 +1,158 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+body {
+  font-family: 'Cairo', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s ease-out;
+}
+
+/* إخفاء شريط التمرير */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.animate-shimmer {
+  font-family: 'Amiri', serif;
+  background: linear-gradient(
+    to right,
+    #8e9196 15%,
+    #e2e8f0 35%,
+    #ffffff 50%,
+    #e2e8f0 65%,
+    #8e9196 85%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 4s linear infinite;
+}
+
+/* وضع الأبيض (المستبدل بأخضر غامق): جعل كتابة النصوص باللون الأبيض المائل للمنت الفاتح */
+.light p,
+.light span,
+.light a,
+.light h1,
+.light h2,
+.light h3,
+.light h4,
+.light h5,
+.light h6,
+.light label,
+.light input,
+.light select,
+.light textarea {
+  color: #f0fdf4 !important; /* نصوص بيضاء نعناعية ممتازة للتباين */
+}
+
+/* وضع الأبيض (المستبدل بأخضر غامق): تخصيص الخلفيات لتكون درجات الأخضر الداكن الفخم */
+.light,
+.light body,
+.light .bg-slate-50,
+.light .bg-slate-100\/50,
+.light .bg-slate-100\/40,
+.light .bg-slate-100\/60,
+.light .bg-slate-100\/30 {
+  background-color: #022c22 !important; /* أخضر غامق جداً (مثل البار العلوي emerald-950) */
+}
+
+.light .bg-white,
+.light .bg-slate-50\/50,
+.light .bg-blue-50 {
+  background-color: #064e3b !important; /* أخضر داكن (emerald-900) للبطاقات والعناصر الداخلية */
+}
+
+.light .bg-pure-white {
+  background-color: #ffffff !important; /* خلفية بيضاء صريحة */
+}
+
+.light .border-blue-500 {
+  border-color: #3b82f6 !important; /* حدود زرقاء صريحة */
+}
+
+.light .bg-slate-100,
+.light .bg-slate-150,
+.light .bg-slate-200 {
+  background-color: #047857 !important; /* أخضر زمردي متوسط (emerald-700) للتبويبات والترويسات */
+}
+
+.light .border-slate-200,
+.light .border-slate-100,
+.light .border-slate-300,
+.light .border-slate-250,
+.light .border-slate-350,
+.light .border-slate-200\/60,
+.light .border-blue-200,
+.light .border-blue-400 {
+  border-color: #065f46 !important; /* حدود بلون أخضر زمردي متناسق */
+}
+
+/* استثناء النصوص ذات الألوان التعبيرية والرمزية للحفاظ على دلالتها */
+.light .text-emerald-400, .light .text-emerald-400 * { color: #34d399 !important; }
+.light .text-emerald-500, .light .text-emerald-500 * { color: #10b981 !important; }
+.light .text-emerald-600, .light .text-emerald-600 * { color: #059669 !important; }
+.light .text-emerald-650, .light .text-emerald-650 * { color: #047857 !important; }
+.light .text-green-400, .light .text-green-400 * { color: #4ade80 !important; }
+.light .text-green-500, .light .text-green-500 * { color: #22c55e !important; }
+.light .text-green-650, .light .text-green-650 * { color: #15803d !important; }
+.light .text-red-400, .light .text-red-400 * { color: #f87171 !important; }
+.light .text-red-500, .light .text-red-500 * { color: #ef4444 !important; }
+.light .text-red-600, .light .text-red-600 * { color: #dc2626 !important; }
+.light .text-red-650, .light .text-red-650 * { color: #b91c1c !important; }
+.light .text-amber-500, .light .text-amber-500 * { color: #f59e0b !important; }
+.light .text-amber-600, .light .text-amber-600 * { color: #d97706 !important; }
+.light .text-orange-400, .light .text-orange-400 * { color: #fb923c !important; }
+.light .text-orange-500, .light .text-orange-500 * { color: #f97316 !important; }
+.light .text-orange-600, .light .text-orange-600 * { color: #ea580c !important; }
+.light .text-yellow-400, .light .text-yellow-400 * { color: #facc15 !important; }
+.light .text-yellow-555, .light .text-yellow-555 * { color: #ca8a04 !important; }
+.light .text-yellow-500, .light .text-yellow-500 * { color: #eab308 !important; }
+.light .text-blue-500, .light .text-blue-500 * { color: #3b82f6 !important; }
+.light .text-blue-600, .light .text-blue-600 * { color: #2563eb !important; }
+
+/* استثناء العناصر ذات الخلفيات الداكنة التي يجب أن تبقى بلون فاتح */
+.light .bg-emerald-950,
+.light .bg-emerald-950 *,
+.light .bg-slate-900,
+.light .bg-slate-900 *,
+.light .light-text-white,
+.light .light-text-white * {
+  color: #ffffff !important;
+}

@@ -1,0 +1,662 @@
+<USER_REQUEST>
+اضف زر رجوع للصفحة الرئيسية  في صفحة تسجيل الدخول 
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T00:54:08+03:00.
+</ADDITIONAL_METADATA>
+<USER_SETTINGS_CHANGE>
+The user changed setting `Model Selection` from None to Gemini 3.5 Flash (Medium). No need to comment on this change if the user doesn't ask about it. If reporting what model you are, please use a human readable name instead of the exact string.
+</USER_SETTINGS_CHANGE>
+<USER_REQUEST>
+شغل السيرفر
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T00:57:03+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+سؤال هل اذا رفعت المشروع على استضافة هوستنكر هل احتار firebase و موقع رفع الصور ام هوستنكر يغنيني عنهم لحفظ البيانات
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T01:09:16+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+الخلاصة ايهما افضل للبيانات
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T01:11:29+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+انا استخدم firebase مجلني ليس مدفوع هل يسبب مشاكل او توقف الخدمة
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T01:12:49+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+اي خطة تنفع المشروع هذا
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T01:21:53+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+ما اسم الخطة المناسبة 
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T01:24:19+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T01:25:43+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+اذا نفذت المدة و لم اجدد ماذا يحدث
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T01:41:03+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+هل الدومين افقده
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T01:47:20+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+اضف زر عائم جانب اسفل الصفحة يكون للواتساب
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T01:48:18+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+اريد اضافة الرقم من خلال لوحة التحكم الادمن
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T01:49:33+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+شغل السيرفر
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T01:50:27+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+اجعله رابط داخل الشبكة ايضا
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T01:54:06+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+هناك مشكلة عند اتمام الشراء الزبون يظهر مبلغ الشراء عليه ضريبة 15 % اريد السعر صافي يكون لا اريد ضريبة
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T22:34:16+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+قم بتغيير اللون الاصفر لاي نص او مبلغ في المشروع
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T22:38:31+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+الي لون ابيض
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T22:38:50+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+اجعل لون الباكراوند نيلي فاتح
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T22:40:57+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+نعم 
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T22:41:46+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+شغل السيرفر من جديد
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T22:44:18+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+شغله من جديد
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T22:48:34+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+كيف افتح تيرمنال هنا
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T22:52:30+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+شغله من جديد
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T22:52:48+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+شغله من جديد
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T22:55:14+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+شغله من جديد
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T22:57:46+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+شغله من جديد
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T23:03:42+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+شغله من جديد
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T23:05:14+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+C:\Users\MR7\Downloads\diamond.png
+
+استبدل الشعار المستخدم في المشروع بهذا الشعار الجديد
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T23:08:06+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+قم بتطوير الفلترة المنتجات حيث يكون طرفين من و الى حيث من مبلغ 0 الطرف الاول الى اعلى مبلغ
+عند تحريك الطرف الايمن يظهر عداد مبلغ فيه فاصلة عشرية و الجهة اليمين للاعلى ايضا يظهر النتيجة الحد الذي تم تحديده اسفله و زر لاتمام عملية الفلترة
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T23:11:36+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+امه دقيق جدا و غير مريح
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T23:13:27+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+قم بتطوير الفلترة المنتجات ادخال ادنى سعر و الى  ادخال اعلى سعر
+بكشل احترافي الحقلين فيه نص مائي اختر ادنى مبلغ و اختر اعلى مبلغ
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T23:15:20+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+اريد الفاصلة العشرية تضاف اثناء كتابة في الحقل
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-06T23:16:15+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+الفخامة والتميز في عالم المجوهرات والألماس غيرها الى 
+الفخامة والتميز في عالم المجوهرات والألماس منذ 1965
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T00:02:36+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+قم بتكبير نص الفخامة والتميز في عالم المجوهرات والألماس منذ 1965
+درجتين
+
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T00:05:23+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+قم بتكبير نص الفخامة والتميز في عالم المجوهرات والألماس منذ 1965
+درجتين
+
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T00:06:37+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+قم بتغير نوع الخط
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T00:07:13+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+غره لخط اخر
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T00:10:19+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+خط اخر
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T00:13:03+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+قم بتكبيره درجتين
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T00:13:54+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+نعم
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T00:15:52+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+صغرها درجة
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T00:19:46+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+غيرها الى الفخامة والتميز في عالم المجوهرات والألماس منذ عام 1965
+
+
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T00:25:48+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+صغرها نصف درجة
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T00:27:13+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+قم بأضافة زر عليه ايقونة راس عند ضغطه يوجهني الى صفحة تسجيل دخول و صفحة انشاء حساب تكون داخل الصفحة اعلى الحقول زرين انشاء حساب يظهر لي حقول انشاء الحساب و زر تسجيل دخول يظهر لي حقول تسجيل الدخول و اضف زر لعمل مصادفة مع gmail و عند ضغطه يطلب تعيين الاسم او يستخدم الاسم المستخدم ب gmail تلقائيا حسب الاختيار 
+اريده احترافي يكون 
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T00:29:53+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+نعم باشر بالعمل
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T00:30:49+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+اضف زر لعمل حفظ للمنتج في قائمة المحفوظات اي اريد ايضا زر حفظ على كل المنتجات مثل الذي في انستقرام
+و يحفظ في الصفحة المحفوظات 
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T00:32:43+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+اضف زر صفحة المحفوظات جنب زر حسابي
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T00:34:15+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+الغي كلمة المحفوظات
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T00:35:14+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+اللوكو الذي يظهر عند زيارة الموقع لا تظهره عند عمل رجوع من صفحة الى الصفحة الرئيسية 
+فقط عند الدخول للموقع يظهر
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T00:36:31+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+صغر حقول الفلترى 
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T00:42:45+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+اريد تفعيل مصادقة gmail مع fairebase
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T00:46:20+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+نعم
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T00:48:39+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T00:50:03+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+ماذا اضع في Public-facing name for project
+
+
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T00:50:40+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T00:53:25+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T00:59:34+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T01:00:24+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T01:01:03+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+import { getAnalytics } from "firebase/analytics";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyDSW2nFlrENOtgV7zAAUP1X1hoyf_buEHM",
+  authDomain: "dimo-8e459.firebaseapp.com",
+  databaseURL: "https://dimo-8e459-default-rtdb.firebaseio.com",
+  projectId: "dimo-8e459",
+  storageBucket: "dimo-8e459.firebasestorage.app",
+  messagingSenderId: "507669945909",
+  appId: "1:507669945909:web:9ed4dc0ca1468ab2089b7c",
+  measurementId: "G-9VVT6YSR4K"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const analytics = getAnalytics(app);
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T01:01:40+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T01:03:01+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T01:03:32+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+شغل السيرفر
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T01:07:14+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T01:07:32+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+vercel.app رفعته على
+لكن نفس المشكلة 
+
+
+
+لكنه نجح في http://localhost:5173
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T01:09:36+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+نجح لكن اريد منك حذف تسجيل الدخول التجريبي الذي كان في GMAIL 
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T01:12:06+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+هذا التحذير اضنه غير امن عند ظهوره لا اريد هذه التفاصيل تظهر فقط يعطيني ان هناك مشكلة في تسجيل الدخول
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T01:13:39+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+هذا التحذير غير امن لا اريد احد يطلع عليه اريد تظهر فقط رسالة انه هناك خطا في تسجيل الدخول
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T01:14:27+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+شغل السيرفر
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T01:21:11+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+عدد الاشعارات فوق السلة و فوق زر صفحة المحفوظات غير منتظم اجعله اكبر 
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T01:22:29+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+اللوكو كان يظهر عند زيارة الصفحة الرئيسية بشكل كبير ثم يصغر و يستقر في وسط البار العلوي لماذا لم يعد يظهر 
+الذيب اريده عند عمل رجوع من صفحة معينة للصفحة الرئيسية لا يظهر فقط اذا عمل اعادة تحميل للصفحة المنتجات او زيارة الموقع 
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T01:25:48+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+لماذا يظهر هذا الاسم و من اين اغيره
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T01:28:00+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T01:38:26+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T01:39:09+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+كيف اوثق
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T01:40:31+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+هناك مشكلة عند اضافة منتجات الى السلة و تسجيل خروج و العودة مرة اخرى تكون قد اختفت المنتجات التي في السلة
+
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T01:43:25+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+افتح السيرفر
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T02:36:44+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+عند ضغط زر عرض التفاصيل في المنتج المحفوض اريد يظهر تفاصيل المنتج بنافذة منبثقة
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T02:38:43+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+شغل السيرفر
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T22:53:30+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+اريد تشغيله على هاتف
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T22:54:43+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+اضف امكانية مسح الزبائن من قائم ةالزبائن حذف من الداتا يكون زر حذف جنب زر مراسلة و يطلب تاكيد الحذف اريد
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T22:59:23+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+اريد حذف الطلبات ايضا و عند حذفه يحذف من عند الزبون الذي قدم طلب الشراء ايضا و الزبون ايضا اريد منه امكانية حذف طلبه ان لم يكن ملغي او معلق لكن اذا تم الموافقة عليه من قبل الادمن لا يمكن حذفه الا من قبل الادمن
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T23:01:54+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+قم بتضيط حسابات الاحصاءات اي يتم تحديث مباشر لاي عملية تظاف و تنقص حسب
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T23:05:58+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+عندما ينشا الزبون حساب اريد يظهر لي في الزبائن و الاحصائيات الان خطا لا تظهر ارقام منطقية
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T23:20:44+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+عند ضغط مراسلة على حساب الزبون تظهر صفحة بيضاء لا تظهر لي نافذة الدردشة
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T23:35:45+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+هناك مشكلة في تحميل صفحة الزبائن و الطلبات دائما لا تظهر الا عند تسجيل الخروج و بعدها الدخول مرة اخرى للادمن
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T23:37:51+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+عالج المشكلة بدون التاثير على بيانات المنتجات و الصور فقط الطلبات و الزبائن و المراسلة
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T23:38:46+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+عند حذف حساب زبون اريد حذف تلقائي بدون عمل ريفريش للصفحة كاملة 
+و اضن هناك مشكلة يوجد حساب زبون لا يحذف حتى بعد تاكيد الحذف  هذا بالصورة
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T23:41:07+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+شغل السيرفر
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T23:51:08+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+اريد اللون الموقع الان يكون هو وضع دارك مود و اريد الاساسي يكون باكراوند خلف المنتجات ابيض و المنتجات بلون رمادي فاتح و زر وضع المود يكون جنب زر السلة وضع داكن هو الدزاين الحالي و وضغ الاساسي يكون الابيض و ابقي البار الاعلى بنفس اللون و الترتيب و اجعل الذي في الصورة المرفقة يكون في البار العلوي اسفل اللوكو
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T23:55:27+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+الانواع التي في البار العلوي في الهواتف ممكن سحبها يمين يسار لرؤية المتبقية لكن في الحاسوب لا يمكن سحبها عالج المشكلة بدون تخريب الهواتف
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T23:59:33+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+نعم
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-07T23:59:56+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+جيد لكن من اليمين النوع لا يظهر كاملا 
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-08T00:03:14+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+شغل السيرفر
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-08T00:11:22+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+من منظور الهواتف انظر الى الفخامة والتميز في عالم المجوهرات والألماس منذ عام 1965
+تحت الشعار غير منتظمة في وسطة بل على اليسار 
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-08T00:13:18+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+شغل السيرفر
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-08T01:09:56+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+شغل السيرفر اريد اجربه على الهاتف
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-08T01:10:35+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+شغله
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-08T01:10:51+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+اجعل مود الابيض هو الافتراضي 
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-08T01:11:56+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+ ما زال الفخامة والتميز في عالم المجوهرات والألماس منذ عام 1965 ليس متوسط اللوكو في البار العلوي في الهواتف
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-08T01:13:42+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+وضع المود فوق زر الحساب
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-08T01:15:03+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+اعلى زر الحساب و ليس جانبه 
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-08T01:15:27+03:00.
+</ADDITIONAL_METADATA>
+<USER_REQUEST>
+انقل  زر صفحة المحفوظات ليكون فوق زر السلة
+
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-06-08T01:17:13+03:00.
+</ADDITIONAL_METADATA>
